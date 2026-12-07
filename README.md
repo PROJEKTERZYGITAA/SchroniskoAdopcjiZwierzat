@@ -1,4 +1,4 @@
-![alt text](https://github.com/B4mbiczeQ/strona_adopcji_zwierzat/blob/master/pochita.jpg)
+![alt text](https://github.com/PROJEKTERZYGITAA/SchroniskoAdopcjiZwierzat/blob/main/pochita.jpg)
 # Schronisko Adopcji Zwierząt
 
 Aplikacja schroniska adopcji zwierząt składająca się z: 
