@@ -30,9 +30,9 @@ Aplikacja schroniska adopcji zwierząt składająca się z:
 
 * ​getAnimalById(id) – pobieranie szczegółowych informacji o konkretnym zwierzaku (zdjęcia, opis charakteru, historia szczepień).
  
-* addAnimal(animalData) / updateAnimal(id, data) – dodawanie nowego podopiecznego do bazy lub edycja jego danych (np. zmiana statusu na „adoptowany”).
-*
-* deleteAnimal(id) – usuwanie wpisu z bazy danych
+* addAnimal(animalData) / updateAnimal(id, data) – dodawanie nowego zwierzaka do bazy lub edycja jego danych (np. zmiana statusu na „adoptowany”).
+
+* deleteAnimal(id) – usuwanie zwierzaka z bazy danych
 
 
 ## Autorzy
