@@ -24,6 +24,17 @@ Aplikacja schroniska adopcji zwierząt składająca się z:
 * Wypakować z paczki;
 * Odpalić główny plik aplikacji.
 
+## Podstawowe funkcje
+
+* ​getAnimals(filters) – pobieranie listy zwierząt do wyświetlenia w katalogu (z możliwością filtrowania po gatunku, wieku, płci czy statusie adopcji).
+
+* ​getAnimalById(id) – pobieranie szczegółowych informacji o konkretnym zwierzaku (zdjęcia, opis charakteru, historia szczepień).
+ 
+* addAnimal(animalData) / updateAnimal(id, data) – dodawanie nowego podopiecznego do bazy lub edycja jego danych (np. zmiana statusu na „adoptowany”).
+
+​* deleteAnimal(id) – usuwanie wpisu z bazy danych
+
+
 ## Autorzy
 
 - [Piotr Mikulski](https://github.com/ButcheredPossum)
